@@ -1,23 +1,25 @@
 1.  /
-* Splash
+   * Splash
 
 2. /login
    * SessionForm
 
 3. /signup
-* SessionForm
+   * SessionForm
 
-* /feed
-* * ListingsIndex
-* * ListingIndexItem
+4. /feed
+   * ListingsIndex
+   * ListingIndexItem
 
-* /users/:userId
-* * ProfileComponent
-* * ListingsIndex
-* * ListingIndexItem
-* /listing/new
-**  ListingForm
-* /listing/:listingId
-* * ListingShow
-* * /listings/:listingId/edit
-* * ListingForm
+5. /users/:userId
+   * ProfileComponent
+   * ListingsIndex
+   * ListingIndexItem
+
+6. /listing/new
+   *  ListingForm
+
+7. /listing/:listingId
+   * ListingShow
+   * /listings/:listingId/edit
+   * ListingForm
