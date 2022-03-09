@@ -1,12 +1,16 @@
 * /
 * * Splash
+
 * /login
 * * SessionForm
+
 * /signup
 * * SessionForm
+
 * /feed
 * * ListingsIndex
-* * * ListingIndexItem
+* * ListingIndexItem
+
 * /users/:userId
 * * ProfileComponent
 * * ListingsIndex
