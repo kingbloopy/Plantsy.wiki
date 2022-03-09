@@ -13,23 +13,69 @@
 * index on `username`, unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique: true
-* has_many `posts`
-* has_many `favorite_items`
+* has_many `listings`
+* has_many `favorites`
 * has_many `favorite_shops`
 * has_many `reviews`
 
 
-### Posts
+### Listings
 
 |column name | data type | details |
 | ---------- | --------- | -------|
 | `id`         | integer   | not null, indexed, unique |
 | `images` | array | |
 | `body` | text | not null |
-| `author_id` | integer | not null, indexed, foreign key |
+| `seller_id` | integer | not null, indexed, foreign key |
 |`created_at` |	datetime	| not null|
 | `updated_at` |	datetime|	not null|
 
-* `author_id` references `users`
-* index on `author_id`
-* belongs_to `author`
+* `seller_id` references `users`
+* index on `seller_id`
+* belongs_to `seller`
+* has many `reviews`
+
+### Favorites
+
+|column name |	data type |	details |
+| --------- | ---------- | ------------|
+|`id`	|integer|	not null, primary key|
+|`user_id`|	integer|	not null, indexed, foreign key|
+|`listing_id`|	integer|	not null, indexed, foreign key|
+|`created_at`|	datetime|	not null|
+|`updated_at`|	datetime	|not null|
+
+* `user_id` references `users`
+* `listing_id` references `listings`
+* index on [:listing_id, :user_id], unique: true
+* belongs_to `listing`
+* belongs_to `user`
+
+### Favorite Shops
+
+|column name |	data type |	details |
+| --------- | ---------- | ------------|
+|`id`	|integer|	not null, primary key|
+|`user_id`|	integer|	not null, indexed, foreign key|
+|`created_at`|	datetime|	not null|
+|`updated_at`|	datetime	|not null|
+
+* `user_id` references `users`
+* index on [:user_id], unique: true
+* belongs_to `user`
+
+### Reviews
+
+|column name |	data type |	details |
+| --------- | ---------- | ------------|
+|`id`	|integer|	not null, primary key|
+|`user_id`|	integer|	not null, indexed, foreign key|
+|`listing_id`|	integer|	not null, indexed, foreign key|
+|`created_at`|	datetime|	not null|
+|`updated_at`|	datetime	|not null|
+
+* `user_id` references `users`
+* `listing_id` references `listings`
+* index on [:listing_id, :user_id], unique: true
+* belongs_to `listing`
+* belongs_to `user`
