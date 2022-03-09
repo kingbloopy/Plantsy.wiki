@@ -1,19 +1,19 @@
 * /
-Splash
+* * Splash
 * /login
-SessionForm
+* * SessionForm
 * /signup
 * * SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+* /feed
+* * ListingsIndex
+* * * ListingIndexItem
+* /users/:userId
+* * ProfileComponent
+* * ListingsIndex
+* * ListingIndexItem
+* /listing/new
+**  ListingForm
+* /listing/:listingId
+* * ListingShow
+* * /listings/:listingId/edit
+* * ListingForm
