@@ -1,10 +1,10 @@
-* /
+1.  /
 * * Splash
 
-* /login
+2. /login
 * * SessionForm
 
-* /signup
+3. /signup
 * * SessionForm
 
 * /feed
