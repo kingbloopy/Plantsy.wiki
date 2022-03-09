@@ -1,9 +1,9 @@
 * /
 Splash
 * /login
-> SessionForm
+SessionForm
 * /signup
-> SessionForm
+* * SessionForm
 /feed
 ChirpIndex
 ChirpIndexItem
