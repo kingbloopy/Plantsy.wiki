@@ -1,11 +1,11 @@
 1.  /
-* * Splash
+* Splash
 
 2. /login
-* * SessionForm
+* SessionForm
 
 3. /signup
-* * SessionForm
+* SessionForm
 
 * /feed
 * * ListingsIndex
