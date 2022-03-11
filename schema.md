@@ -28,6 +28,7 @@
 | `category` | string | not null, indexed |
 | `body` | text | not null |
 | `seller_id` | integer | not null, indexed, foreign key |
+| `cart_id` | integer| indexed, foreign key|
 |`created_at` |	datetime	| not null|
 | `updated_at` |	datetime|	not null|
 
@@ -35,6 +36,17 @@
 * index on `seller_id`
 * belongs_to `seller`
 * has many `reviews`
+
+### Cart
+
+|column name |	data type |	details |
+| ----------| ---------- | ------------|
+| `id`  |    integer | not null, indexed, primary key|
+| `user_id` | integer | not null, foreign key |
+|`created_at` |	datetime	| not null|
+| `updated_at` |	datetime|	not null|
+* belongs to `user`
+* has_many `listings`
 
 ### Favorites
 
