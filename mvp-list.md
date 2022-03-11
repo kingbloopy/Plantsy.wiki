@@ -11,9 +11,11 @@ Plantsy is an e-commerce platform that allows users to buy and sell a variety of
 * Logged in users can create a listing
 * Users can view a posted listings
 * Logged in users can edit existing listings
+* Logged in users can delete their own listings
 
 4. Favorites (, 2 days)
 * Logged in users can 'favorite' listings
+* Logged in users can unfavorite listings
 
 5. Reviews (, 2 days)
 * Logged in users can 'review' listings
