@@ -24,7 +24,6 @@
 |column name | data type | details |
 | ---------- | --------- | -------|
 | `id`         | integer   | not null, indexed, unique |
-| `images` | array | |
 | `body` | text | not null |
 | `seller_id` | integer | not null, indexed, foreign key |
 |`created_at` |	datetime	| not null|
