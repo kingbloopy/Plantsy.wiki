@@ -25,6 +25,7 @@
 | ---------- | --------- | -------|
 | `id`         | integer   | not null, indexed, unique |
 | `title` | string | not null, indexed|
+| `category` | string | not null, indexed |
 | `body` | text | not null |
 | `seller_id` | integer | not null, indexed, foreign key |
 |`created_at` |	datetime	| not null|
