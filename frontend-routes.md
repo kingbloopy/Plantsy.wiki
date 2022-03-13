@@ -36,3 +36,17 @@
 
 11. /category/:categoryId
    * CategoryShow
+
+
+--------
+_components are organized as follows:_
+
+* Root
+   * App
+      * Header
+         * Logo
+         * Search Bar
+         * Sign In
+         * Shopping Cart
+      * [main components]
+      * Footer
