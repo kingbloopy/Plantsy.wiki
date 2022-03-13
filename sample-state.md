@@ -92,7 +92,7 @@
   errors: {
     login: ["Invalid credentials, please try again"],
     checkoutError: ["Please sign in to checkout your items"],
-    productForm: ["Listing descrition cannot be blank", "Title cannot be blank"],
+    productForm: ["Listing description cannot be blank", "Title cannot be blank"],
     reviewForm: ["Rating cannot be blank", "Please sign in to review this item"],
     productError: ["Sorry, we cannot find the item you are looking for..."]
 
