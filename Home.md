@@ -9,6 +9,6 @@ Welcome to the Plantsy wiki!
 
 [Schema](schema)
 
-[Routes](routes)
+[Frontend Routes and Components](Frontend Routes and Components)
 
 [Sample State](sample-state)
