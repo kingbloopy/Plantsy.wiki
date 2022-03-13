@@ -62,9 +62,6 @@
 * `product_id` references `products`
 * index on [:product_id, :reviewer_id], unique: true
 
-----------
-
-_not sure if favorites and favorites shops will be needed:_
 
 ### Favorites
 
