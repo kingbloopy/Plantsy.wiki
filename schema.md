@@ -22,6 +22,7 @@
 | `category` | string | not null, indexed |
 | `description` | text | not null |
 | `price` | decimal | not null |
+| `quantity` | integer | not null |
 | `seller_id` | integer | not null, indexed, foreign key |
 |`created_at` |	datetime	| not null|
 | `updated_at` |	datetime|	not null|
