@@ -12,11 +12,6 @@
 
 * index on `email`, unique: true
 * index on `session_token`, unique: true
-* has_many `products`
-* has_many `favorites`
-* has_many `favorite_shops`
-* has_many `reviews`
-
 
 ### Products
 
@@ -26,15 +21,14 @@
 | `title` | string | not null, indexed|
 | `category` | string | not null, indexed |
 | `description` | text | not null |
+| `price` | decimal | not null |
 | `seller_id` | integer | not null, indexed, foreign key |
-| `cart_id` | integer| indexed, foreign key|
 |`created_at` |	datetime	| not null|
 | `updated_at` |	datetime|	not null|
 
 * `seller_id` references `users`
 * index on `seller_id`
-* belongs_to `seller`
-* has many `reviews`
+* index on `title`
 
 ### Cart
 
@@ -42,10 +36,14 @@
 | ----------| ---------- | ------------|
 | `id`  |    integer | not null, indexed, primary key|
 | `user_id` | integer | not null, foreign key |
+| `product_id` | integer | not null, indexed, foreign key|
+| `quantity`  | integer | not null |
 |`created_at` |	datetime	| not null|
 | `updated_at` |	datetime|	not null|
-* belongs to `user`
-* has_many `listings`
+* index on `user_id` and `product_id`
+* index on `[user_id, product_id], unique: true`
+* `user_id` references a `user`
+* `product_id` references a `product`
 
 ### Reviews
 
@@ -53,17 +51,16 @@
 | --------- | ---------- | ------------|
 |`id`	|integer|	not null, primary key|
 |`user_id`|	integer|	not null, indexed, foreign key|
-|`listing_id`|	integer|	not null, indexed, foreign key|
+|`product_id`|	integer|	not null, indexed, foreign key|
 | `rating` | integer | not null |
-| `body` | text |  |
+| `content` | text |  |
+| `helpful` | boolean | not null, default: false |
 |`created_at`|	datetime|	not null|
 |`updated_at`|	datetime	|not null|
 
 * `user_id` references `users`
-* `listing_id` references `listings`
-* index on [:listing_id, :user_id], unique: true
-* belongs_to `listing`
-* belongs_to `user`
+* `product_id` references `products`
+* index on [:product_id, :user_id], unique: true
 
 ----------
 
