@@ -65,7 +65,9 @@
 * belongs_to `listing`
 * belongs_to `user`
 
-_not sure if favorites and favorites shops will be needed_
+----------
+
+_not sure if favorites and favorites shops will be needed:_
 
 ### Favorites
 
