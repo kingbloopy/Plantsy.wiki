@@ -2,49 +2,71 @@
 
 {
   entities: {
-    listings: {
+    products: {
       1: {
         id: 1,
           title: 'Kentia Palm',
-            body: "Small 6in kentia palm for home decor...",
-              authorId: 11,
-              reviews: []
+          description: "Small 6in kentia palm for home decor...",
+          price: 299.99,
+          category: 'houseplant',
+          photoUrl: 'insert-link-here',
+          quantity: 2,
+          sellerId: 11,
+          reviews: []
       },
       2: {
         id: 2,
           title: 'Purple Phalaenopsis Orchid',
-            body: "Phalaenopsis orchids are easy to care for and bloom for many months...",
-              authorId: 25,
-              reviews: []
+            description: "Phalaenopsis orchids are easy to care for and bloom for many months...",
+            price: 29.99,
+            category: 'orchid',
+            photoUrl: 'insert-link-here',
+            quantity: 4,
+            sellerId: 25,
+            reviews: []
       },
       3: {
         id: 3,
           title: 'Small Succulent Assortment',
-        body: "Assortment includes a variety of various succulent types...",
-          authorId: 11,
-        reviews: [1]
+          description: "Assortment includes a variety of various succulent types...",
+          price: 12.00,
+          category: 'succulent',
+          photoUrl: 'insert-link-here',
+          quantity: 3,
+          sellerId: 11,
+          reviews: [1]
       }
     },
     users: {
       11: {
         id: 11,
-          username: "plant_lover_3000",     
+          name: "Aliah Smith",
+          email: 'aliyay@gmail.com',     
           favorites: [2],
           favoriteShops: [25]
       },
       25: {
         id: 25,
-          username: "flower.lady22",
-            imgUrl: "insert_profile_photo.jpg",
-            favorites: [1, 3],
-            favoriteShops: []
+          name: "Luke Pinheart",
+          email: 'plantlover3000@yahoo.com',
+          imgUrl: "insert_profile_photo.jpg", // not sure to implement yet
+          favorites: [1, 3],
+          favoriteShops: []
+      }
+    },
+    cart: {
+      1: {
+        id: 11,
+        userId: 1,
+        productId: 2,
+        quantity: 2
       }
     },
     favorites: {
       1: {
         id: 1,
           userId: 2,
-            listingID: 1
+          productID: 1
       }
     },
     favoriteShops: {
@@ -57,7 +79,7 @@
       1: {
         id: 1,
         userId: 2,
-        listingID: 3,
+        productID: 3,
         rating: 5,
         body: "Great plant, would buy again!"
       }
@@ -65,11 +87,15 @@
   },
   ui: {
     loading: true / false,
-      modal: true / false
+    modal: true / false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-      listingForm: ["Listing body cannot be blank", "Title cannot be blank"],
+    login: ["Invalid credentials, please try again"],
+    checkoutError: ["Please sign in to checkout your items"],
+    productForm: ["Listing descrition cannot be blank", "Title cannot be blank"],
+    reviewForm: ["Rating cannot be blank", "Please sign in to review this item"],
+    productError: ["Sorry, we cannot find the item you are looking for..."]
+
   },
   session: { currentUserId: 25 }
 }
