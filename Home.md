@@ -12,7 +12,3 @@ Welcome to the Plantsy wiki!
 [Routes](routes)
 
 [Sample State](sample-state)
-
-[Component Hierarchy](component-hierarchy)
-
-[Wireframes](wireframes)
