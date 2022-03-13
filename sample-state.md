@@ -4,13 +4,13 @@
     listings: {
       1: {
         id: 1,
-        title: 'Kentia Palm'
+        title: 'Kentia Palm',
         body: "Small 6in kentia palm for home decor...",
         authorId: 11,
       },
       2: {
         id: 2,
-        title: 'Purple Phalaenopsis Orchid'
+        title: 'Purple Phalaenopsis Orchid',
         body: "Phalaenopsis orchids are easy to care for and bloom for many months...",
         authorId: 25,
       },
