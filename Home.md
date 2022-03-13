@@ -11,4 +11,6 @@ Welcome to the Plantsy wiki!
 
 [Frontend Routes and Components](frontend-routes)
 
+[Backend Routes](backend-routes)
+
 [Sample State](sample-state)
