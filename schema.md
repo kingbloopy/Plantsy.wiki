@@ -50,7 +50,7 @@
 |column name |	data type |	details |
 | --------- | ---------- | ------------|
 |`id`	|integer|	not null, primary key|
-|`user_id`|	integer|	not null, indexed, foreign key|
+|`reviewer_id`|	integer|	not null, indexed, foreign key|
 |`product_id`|	integer|	not null, indexed, foreign key|
 | `rating` | integer | not null |
 | `content` | text |  |
@@ -58,9 +58,9 @@
 |`created_at`|	datetime|	not null|
 |`updated_at`|	datetime	|not null|
 
-* `user_id` references `users`
+* `reviewer_id` references `users`
 * `product_id` references `products`
-* index on [:product_id, :user_id], unique: true
+* index on [:product_id, :reviewer_id], unique: true
 
 ----------
 
@@ -72,25 +72,22 @@ _not sure if favorites and favorites shops will be needed:_
 | --------- | ---------- | ------------|
 |`id`	|integer|	not null, primary key|
 |`user_id`|	integer|	not null, indexed, foreign key|
-|`listing_id`|	integer|	not null, indexed, foreign key|
+|`product_id`|	integer|	not null, indexed, foreign key|
 |`created_at`|	datetime|	not null|
 |`updated_at`|	datetime	|not null|
 
 * `user_id` references `users`
-* `listing_id` references `listings`
-* index on [:listing_id, :user_id], unique: true
-* belongs_to `listing`
-* belongs_to `user`
+* `product_id` references `products`
+* index on [:product_id, :user_id], unique: true
 
 ### Favorite Shops
 
 |column name |	data type |	details |
 | --------- | ---------- | ------------|
 |`id`	|integer|	not null, primary key|
-|`user_id`|	integer|	not null, indexed, foreign key|
+|`shop_id`|	integer|	not null, indexed, foreign key|
 |`created_at`|	datetime|	not null|
 |`updated_at`|	datetime	|not null|
 
-* `user_id` references `users`
-* index on [:user_id], unique: true
-* belongs_to `user`
+* `shop_id` references `users`
+* index on [:shop_id], unique: true
