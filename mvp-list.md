@@ -24,11 +24,11 @@ Plantsy is an e-commerce platform that allows users to buy and sell a variety of
 * Listings display reviews
 * Users can click on a helpful button
 
-5. Dashboard and Profile (4 day)
+5. Dashboard and Profile (4 days)
 * Users have a private dashboard with their favorites and favorite stores
 * Users have a public profile of their own store
 
-6. Search Users (2 day)
+6. Search Users (2 days)
 * Users can search for other shops
 * Users can search for items names
 
