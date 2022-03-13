@@ -19,31 +19,32 @@ Plantsy is an e-commerce platform that allows users to buy and sell a variety of
 * Shipping cost
 * Select payment method
 
-4. Favorites (2 days)
-* Logged in users can 'favorite' listings
-* Logged in users can unfavorite listings
-
-5. Reviews (2 days)
+4. Reviews (2 days)
 * Logged in users can leave a comment/review on a listing
 * Listings display reviews
 * Users can click on a helpful button
 
-5. Favorite Shops (2 days)
-* Logged in users can favorite other uses (aka shops)
-* Users can unfavorite shops
-
-6. Dashboard and Profile (4 day)
+5. Dashboard and Profile (4 day)
 * Users have a private dashboard with their favorites and favorite stores
 * Users have a public profile of their own store
 
-7. Search Users (2 day)
+6. Search Users (2 day)
 * Users can search for other shops
 * Users can search for items names
 
-8. Item listed by Category (2 days)
+------
+_extra:_
+
+7. Favorites (2 days)
+* Logged in users can 'favorite' listings
+* Logged in users can unfavorite listings
+
+8. Favorite Shops (2 days)
+* Logged in users can favorite other uses (aka shops)
+* Users can unfavorite shops
+
+9. Item listed by Category (2 days)
 * By price ASC or DEC (Bonus)
 * By rating ASC or DEC (Bonus)
-
-8. Production README (0.5 days)
 
 _Timeline will most likely be skewed as it does not account for CSS and design..._
