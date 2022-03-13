@@ -27,6 +27,10 @@
 8. /listing/:listingId/review/new
    * reviewForm
 
+9. /user/:userId/cart
+   * cartIndex
+   * listings/listingId
+
 
 -----------------------
 
@@ -55,4 +59,8 @@
 * POST /api/favorites - favorite a listing
 * DELETE /api/favorites/:id - unfavorite a listing
 
-_Note: favorites does not include a GET route because we will have these routes render the api/listings/show.json.jbuilder view. See Sample State._
+### Cart
+* GET /api/cart/index
+* GET /api/cart/listing/listingId
+
+_Note: favorites does not include a GET route because we will have these routes render the api/listings/show.json.jbuilder view.
