@@ -31,7 +31,7 @@
 * index on `seller_id`
 * index on `title`
 
-### Cart
+### CartItem
 
 |column name |	data type |	details |
 | ----------| ---------- | ------------|
