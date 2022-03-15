@@ -29,6 +29,7 @@
 
 ### User
 * GET /api/users/:id - profile page for user
+
 _may have these nested inside of user json:_
 * GET /api/users/:id/favorites - displays all of users favorite products
 * GET /api/users/:id/favoriteShops - displays all of users favorite shops
